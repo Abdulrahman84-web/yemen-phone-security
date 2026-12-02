@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "id": "urlhaus",
+      "enabled": false,
+      "authentication": "pending"
+    },
+    {
+      "id": "threatfox",
+      "enabled": false,
+      "authentication": "pending"
+    },
+    {
+      "id": "virustotal",
+      "enabled": false,
+      "authentication": "pending"
+    }
+  ]
+}

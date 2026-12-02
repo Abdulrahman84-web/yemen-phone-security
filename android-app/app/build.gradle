@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+android {
+    namespace 'com.yemen.phonesecurity'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.yemen.phonesecurity'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile '../AndroidManifest.xml'
+            java.srcDirs = ['../src']
+        }
+    }
+}

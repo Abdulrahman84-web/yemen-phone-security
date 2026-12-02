@@ -1,0 +1,9 @@
+{
+  "project": "Yemen Phone Security",
+  "version": "0.1.0",
+  "mode": "local-first",
+  "root_required": false,
+  "external_services_enabled": false,
+  "automatic_uploads": false,
+  "report_format": "json"
+}
