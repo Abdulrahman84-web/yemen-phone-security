@@ -3,7 +3,8 @@ name: Yemen Phone Security APK
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   build:
@@ -25,7 +26,9 @@ jobs:
           gradle-version: '8.11.1'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: ''
 
       - name: Install Android Platform
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
